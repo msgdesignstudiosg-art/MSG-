@@ -1,4 +1,76 @@
-import CURATED_PROJECTS from './curated-projects.json';
+import existingCases from './curated-projects.json';
+const ajiyaCase = {
+ id:'ajiya', t:'AJIYA | 아지야 컵 떡볶이 패키지 디자인', en:'Ajiya Cup Tteokbokki', b:'AJIYA',
+ field:'패키지 · 캐릭터', scope:'Packaging Design & Art Direction', y:'', category:'packaging',
+ cat:'packaging', categories:['packaging'], img:'/studio-assets/ajiya/07-Cover-Spicy.jpg',
+ intro:'', d:[], images:[], modules:[], behance:'https://www.behance.net/gallery/260257973/Ajiya-Topokki-Korean-Cup-Tteokbokki-Packaging'
+};
+const CURATED_PROJECTS = [ajiyaCase, ...existingCases.filter(p=>p.id!=='ajiya')];
+const ajiyaStory = `<style>
+.ajiya-story{background:#fff5da;color:#780718}
+.ajiya-story img,.ajiya-story video{display:block;width:100%;height:auto;margin:0}
+.ajiya-story article{display:none}
+@media(max-width:780px){
+ .ajiya-story .ajiya-copy{display:none}
+ .ajiya-story article{display:block;padding:32px 7%;font:16px/1.55 Arial,sans-serif;word-break:keep-all}
+ .ajiya-story article h2{font:bold 19px/1.3 Arial,sans-serif;margin:0 0 8px;color:inherit}
+ .ajiya-story article p{font:inherit;color:inherit;margin:0}
+ .ajiya-story article p+h2{margin-top:24px}
+ .ajiya-story article:last-of-type:before{content:"";display:block;aspect-ratio:2160/492;background:url("/studio-assets/ajiya/10-Reactions.jpg") top center/100% auto no-repeat;margin:0 -6% 24px}
+}
+</style><div class="ajiya-story"><video controls muted loop playsinline preload="metadata" aria-label="01-Ajiya" src="/studio-assets/ajiya/01-Ajiya.mp4" width="2160" height="900">
+</video>
+<div class="ajiya-copy">
+<img loading="lazy" src="/studio-assets/ajiya/02-First-Bite.jpg" width="2160" height="566" alt="02-First-Bite">
+</div>
+<article>
+<h2>The first bite</h2>
+<p lang="en">How do you show what a sauce tastes like before anyone opens the cup? For Ajiya’s six flavors of cup tteokbokki, we gave the first bite to the rabbit on the label.</p>
+<h2>첫 한입의 표정</h2>
+<p>뚜껑을 열기 전에도 소스의 맛을 상상할 수 있을까요? 아지야 컵떡볶이 여섯 가지 맛을 디자인하며 패키지 속 토끼에게 첫 한 입을 양보했습니다. 토끼의 표정만 봐도 어떤 맛인지 짐작할 수 있도록요.</p>
+</article>
+<video controls muted loop playsinline preload="metadata" aria-label="03-Turn" src="/studio-assets/ajiya/03-Turn.mp4" width="1920" height="1200">
+</video>
+<video controls muted loop playsinline preload="metadata" aria-label="04-Ears" src="/studio-assets/ajiya/04-Ears.mp4" width="1920" height="960">
+</video>
+<div class="ajiya-copy">
+<img loading="lazy" src="/studio-assets/ajiya/05-Packaging.jpg" width="2160" height="566" alt="05-Packaging">
+</div>
+<article>
+<h2>Six faces, one family</h2>
+<p lang="en">A wink for cheese, heart eyes for tomato cream. We kept the rounded Ajiya lettering and changed its color with each flavor. The same color and face appear on the lid so you can pick your cup from above.</p>
+<h2>여섯 가지 맛을 구분하는 법</h2>
+<p>치즈에는 윙크를, 로제에는 하트 눈을 그렸습니다. 아지야 로고의 둥근 글자꼴은 그대로 두고 맛에 따라 색을 바꿨습니다. 컵을 위에서 내려다볼 때도 원하는 맛을 고를 수 있도록 뚜껑에 같은 색과 표정을 담았습니다.</p>
+</article>
+<video controls muted loop playsinline preload="metadata" aria-label="06-Six-Flavors" src="/studio-assets/ajiya/06-Six-Flavors.mp4" width="2160" height="900">
+</video>
+<img loading="lazy" src="/studio-assets/ajiya/07-On-the-Scales.jpg" width="2160" height="1520" alt="07-On-the-Scales">
+<div class="ajiya-copy">
+<img loading="lazy" src="/studio-assets/ajiya/08-Still-Life.jpg" width="2160" height="566" alt="08-Still-Life">
+</div>
+<article>
+<h2>Off the label</h2>
+<p lang="en">We left the rabbit on the cup and let its shadow stretch across the set. A red kitchen scale ties two scenes together. Green onions give way to cheese as we move from sweet to carbonara.</p>
+<h2>패키지 밖으로 나온 토끼</h2>
+<p>컵에 그려진 토끼의 긴 귀가 촬영 배경까지 이어지도록 그림자를 연출했습니다. 달콤맛과 까르보나라맛은 같은 빨간 저울 위에 올렸습니다. 컵 옆에 놓인 대파와 치즈가 두 가지 맛의 차이를 보여줍니다.</p>
+</article>
+<video controls muted loop playsinline preload="metadata" aria-label="09-Kitchen" src="/studio-assets/ajiya/09-Kitchen.mp4" width="1728" height="1080">
+</video>
+<div class="ajiya-copy">
+<img loading="lazy" src="/studio-assets/ajiya/10-Reactions.jpg" width="2160" height="1058" alt="10-Reactions">
+</div>
+<article>
+<h2>In motion</h2>
+<p lang="en">Every 0.4 seconds, one side of the frame changes while the other holds still. Across 30 photographs, a cup sits beside a close-up of the sauce just long enough for the eye to travel between the two.</p>
+<h2>맛을 잇는 리듬</h2>
+<p>0.4초마다 왼쪽과 오른쪽 사진을 번갈아 바꿨습니다. 한쪽에 시선이 머무는 사이 반대편에서 새로운 장면이 시작됩니다. 컵의 색에서 소스의 질감으로 자연스럽게 눈길이 이어지도록 사진 30장의 순서를 정했습니다.</p>
+</article>
+<video controls muted loop playsinline preload="metadata" aria-label="11-Contact" src="/studio-assets/ajiya/11-Contact.mp4" width="1728" height="1080">
+</video>
+<img loading="lazy" src="/studio-assets/ajiya/12-To-Go.jpg" width="2160" height="1416" alt="12-To-Go">
+<video controls muted loop playsinline preload="metadata" aria-label="13-Slot" src="/studio-assets/ajiya/13-Slot.mp4" width="1920" height="1280">
+</video>
+<img loading="lazy" src="/studio-assets/ajiya/14-Ajiya.jpg" width="2160" height="1350" alt="14-Ajiya"></div>`;
 /** Approved MSG exhibition, mounted and disposed by the React shell. */
 export function initializeStudio(host) {
 let disposed=false,refreshGallery=()=>{};
@@ -67,7 +139,13 @@ win.before(projectPage);
 let returnTop=0,projectOpener=null;
 const originalTitle=document.title;
 const escapeMarkup=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let ajiyaObserver;
+function stopAjiya(){
+ ajiyaObserver?.disconnect();
+ projectPage.querySelectorAll('.ajiya-story video').forEach(v=>v.pause());
+}
 function renderSource(p){
+ if(p.id==='ajiya')return `<header class="source-title"><p>${p.field}</p><h1 tabindex="-1">${p.t}</h1></header>${ajiyaStory}`;
  let imageIndex=0;
  const modules=p.modules.map(m=>{
   const ratio=m.height/m.width;
@@ -86,13 +164,22 @@ function showProject(id,push=true){
  if(push){const url=new URL(location.href);url.searchParams.set('case',id);url.hash='';window.history.pushState({msgProject:true},'',url);}
  document.body.classList.add('project-open');document.body.style.overflow='';
  projectPage.hidden=false;
+ stopAjiya();
  projectPage.innerHTML=`<nav class="case-navigation"><button data-project-return>← 작업 목록으로</button><span>SELECTED WORK / ${String(Math.max(0,index)+1).padStart(2,'0')}</span><a href="mailto:hello@msgdesignstudio.com">프로젝트 문의 ↗</a></nav><article class="project-story">${p.modules?renderSource(p):`<header class="project-intro"><div class="project-eyebrow">${p.field}</div><h1 tabindex="-1">${p.t}</h1><p class="project-english">${p.en}</p><div class="project-summary"><p>${p.intro}</p><dl><div><dt>BRAND</dt><dd>${p.b}</dd></div><div><dt>SCOPE</dt><dd>${p.scope}</dd></div></dl></div></header><img class="project-full-image" src="${p.img}" alt="${p.t}" fetchpriority="high"><section class="project-description"><span>BEHIND THE DESIGN</span><div>${p.d.map(x=>`<p>${x}</p>`).join('')}</div></section><div class="project-gallery">${(p.images||[]).filter(img=>img!==p.img).map((img,i)=>`<img class="project-full-image" src="${img}" alt="${p.t} 상세 이미지 ${i+1}" loading="lazy">`).join('')}</div>`}<footer class="project-end">${p.behance?`<a href="${p.behance}" target="_blank" rel="noopener">Behance에서 보기 ↗</a>`:''}<button data-next="${next.id}"><small>NEXT PROJECT</small><strong>${next.b} ↗</strong></button><button data-project-return>← 작업 목록으로</button></footer></article>`;
+ if(p.id==='ajiya'){
+  ajiyaObserver=new IntersectionObserver(entries=>entries.forEach(({target:v,isIntersecting})=>{
+   if(!isIntersecting)v.pause();
+   else if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)v.play().catch(()=>{});
+  }));
+  projectPage.querySelectorAll('video').forEach(v=>{v.muted=true;ajiyaObserver.observe(v);});
+ }
  document.title=p.t+' — MSG Design Studio';
  window.scrollTo({top:0,behavior:'instant'});
  projectPage.querySelector('h1').focus({preventScroll:true});
  document.dispatchEvent(new Event('msg:view'));
 }
 function leaveProject(){
+ stopAjiya();
  projectPage.hidden=true;document.body.classList.remove('project-open');document.title=originalTitle;
  window.scrollTo({top:returnTop,behavior:'instant'});projectOpener?.focus({preventScroll:true});
 }
@@ -185,6 +272,7 @@ return {
   if(active?.type==='folder'&&active.id==='work'){renderFolder(folder('work'));observe();updateProgress();}
  },
  destroy(){
+  stopAjiya();
   disposed=true;events.abort();timers.forEach(id=>{window.clearTimeout(id);window.clearInterval(id);});frames.forEach(id=>window.cancelAnimationFrame(id));observers.forEach(o=>o.disconnect());
   host.querySelectorAll('*').forEach(el=>el.getAnimations().forEach(a=>a.cancel()));
   document.querySelectorAll('.msg-cursor').forEach(el=>el.remove());
