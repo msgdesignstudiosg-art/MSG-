@@ -5,7 +5,73 @@ const ajiyaCase = {
  cat:'packaging', categories:['packaging'], img:'/studio-assets/ajiya/07-Cover-Spicy.jpg',
  intro:'', d:[], images:[], modules:[], behance:'https://www.behance.net/gallery/260257973/Ajiya-Topokki-Korean-Cup-Tteokbokki-Packaging'
 };
-const CURATED_PROJECTS = [ajiyaCase, ...existingCases.filter(p=>p.id!=='ajiya')];
+const offoCase = {
+ id:'offo', t:'OFFO | The Cleansing Collection', en:'OFFO', b:'OFFO',
+ field:'패키지 · 아트 디렉션', scope:'Packaging Design & Art Direction', y:'', category:'packaging',
+ cat:'packaging', categories:['packaging'], img:'/studio-assets/offo/01-Cover.jpg',
+ intro:'', d:[], images:[], modules:[], behance:'https://www.behance.net/gallery/260258877/OFFO-The-Cleansing-Collection'
+};
+const offoStory = `<style>
+.offo-story{background:#fff8e8;color:#780718}
+.offo-story img,.offo-story video{display:block;width:100%;height:auto;margin:0}
+.offo-story article{display:none}
+@media(max-width:780px){
+ .offo-story .offo-copy{display:none}
+ .offo-story article{display:block;padding:32px 7%;font:16px/1.55 Arial,sans-serif;word-break:keep-all}
+ .offo-story article h2{font:bold 19px/1.3 Arial,sans-serif;margin:0 0 8px;color:inherit}
+ .offo-story article p{font:inherit;color:inherit;margin:0}
+ .offo-story article p+h2{margin-top:24px}
+}
+</style><div class="offo-story"><video width="1728" height="1080" playsinline muted loop preload="metadata" src="/studio-assets/offo/01-Take-It-All-OFFO.mp4" tabindex="0" aria-label="Take-It-All-OFFO">
+</video>
+<div class="offo-copy">
+<img loading="lazy" loading="lazy" width="2160" height="560" src="/studio-assets/offo/02-Idea.jpg" alt="Idea">
+</div>
+<article>
+<h2>After the party.</h2>
+<p lang="en">What if the beauty pages of a ’90s teen magazine landed on your bathroom shelf? For OFFO, we took the flash, colour and playfulness of a night out and brought them to the moment the makeup comes off.</p>
+<p>90년대 하이틴 잡지의 뷰티 페이지를 욕실 선반에 옮겨 놓으면 어떨까요? 밤을 함께 보낸 친구들이 화장을 지우는 순간을 떠올렸습니다. 플래시가 터지는 사진과 선명한 색으로, 씻고 잠들기 직전의 들뜬 기분까지 담은 클렌징 컬렉션입니다.</p>
+</article>
+<img loading="lazy" loading="lazy" width="2160" height="1390" src="/studio-assets/offo/03-Collection.jpg" alt="Collection">
+<video width="2160" height="900" playsinline muted loop preload="metadata" src="/studio-assets/offo/04-Foam-Oil-Balm.mp4" tabindex="0" aria-label="Foam-Oil-Balm">
+</video>
+<img loading="lazy" loading="lazy" width="2160" height="520" src="/studio-assets/offo/05-Colour.jpg" alt="Colour">
+<video width="2160" height="900" playsinline muted loop preload="metadata" src="/studio-assets/offo/06-Scrub-Powder-Pads.mp4" tabindex="0" aria-label="Scrub-Powder-Pads">
+</video>
+<div class="offo-copy">
+<img loading="lazy" loading="lazy" width="2160" height="560" src="/studio-assets/offo/07-Identity.jpg" alt="Identity">
+</div>
+<article>
+<h2>Connect the dots.</h2>
+<p lang="en">A pump, a tube and a low, round jar leave very different spaces for a label. We kept the name up front and wrapped the dots around the sides. Turn the pack and the pattern takes over.</p>
+<p>길쭉한 펌프부터 납작한 원형 용기까지, 제품마다 이름을 담을 수 있는 면적이 다릅니다. 정면에는 이름을 또렷하게 남기고 양옆으로 도트를 둘렀어요. 용기를 돌릴수록 작은 점들이 모여 패키지의 주인공이 됩니다.</p>
+</article>
+<img loading="lazy" loading="lazy" width="2160" height="1350" src="/studio-assets/offo/08-The-Pairs.jpg" alt="The-Pairs">
+<video width="2160" height="1040" playsinline muted loop preload="metadata" src="/studio-assets/offo/09-Wash-Up.mp4" tabindex="0" aria-label="Wash-Up">
+</video>
+<div class="offo-copy">
+<img loading="lazy" loading="lazy" width="2160" height="560" src="/studio-assets/offo/10-Art-Direction.jpg" alt="Art-Direction">
+</div>
+<article>
+<h2>Beauty sleep.</h2>
+<p lang="en">Foam becomes a towering hairdo. A bubble of pink gum echoes a round cap. We paired each cleanser with a gesture or a prop, then gave the photographs the grain of a well-read magazine.</p>
+<p>머리 위에 잔뜩 얹은 거품, 둥근 뚜껑을 닮은 분홍색 풍선껌. 클렌저마다 제형과 모양을 떠올리게 하는 몸짓과 소품을 골랐습니다. 몇 번이고 펼쳐 본 잡지처럼 사진 위에는 잔잔한 인쇄 입자를 더했어요.</p>
+</article>
+<video width="2160" height="900" playsinline muted loop preload="metadata" src="/studio-assets/offo/11-Pillow-Talk.mp4" tabindex="0" aria-label="Pillow-Talk">
+</video>
+<img loading="lazy" loading="lazy" width="2160" height="1350" src="/studio-assets/offo/12-Still-Up.jpg" alt="Still-Up">
+<video width="2160" height="900" playsinline muted loop preload="metadata" src="/studio-assets/offo/13-Cleansing-Picks.mp4" tabindex="0" aria-label="Cleansing-Picks">
+</video>
+<div class="offo-copy">
+<img loading="lazy" loading="lazy" width="2160" height="560" src="/studio-assets/offo/14-Motion.jpg" alt="Motion">
+</div>
+<article>
+<h2>Flip through.</h2>
+<p lang="en">Six issues, each with a cover of its own. At 0.4 seconds per photograph, a face gives way to a product, then a close-up of skin. The same pink keeps catching your eye as the pages turn.</p>
+<p>표지가 서로 다른 여섯 권의 잡지처럼 캐러셀을 구성했습니다. 0.4초마다 인물에서 제품으로, 다시 피부의 질감으로 시선이 옮겨 갑니다. 페이지를 빠르게 넘겨도 곳곳에 되풀이되는 분홍색이 OFFO를 떠올리게 합니다.</p>
+</article>
+<img loading="lazy" loading="lazy" width="2160" height="1350" src="/studio-assets/offo/15-Credits.jpg" alt="Credits"></div>`;
+const CURATED_PROJECTS = [offoCase, ajiyaCase, ...existingCases.filter(p=>p.id!=='ajiya')];
 const ajiyaStory = `<style>
 .ajiya-story{background:#fff5da;color:#780718}
 .ajiya-story img,.ajiya-story video{display:block;width:100%;height:auto;margin:0}
@@ -142,10 +208,11 @@ const escapeMarkup=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;',
 let ajiyaObserver;
 function stopAjiya(){
  ajiyaObserver?.disconnect();
- projectPage.querySelectorAll('.ajiya-story video').forEach(v=>v.pause());
+ projectPage.querySelectorAll('.ajiya-story video,.offo-story video').forEach(v=>v.pause());
 }
 function renderSource(p){
  if(p.id==='ajiya')return `<header class="source-title"><p>${p.field}</p><h1 tabindex="-1">${p.t}</h1></header>${ajiyaStory}`;
+ if(p.id==='offo')return `<header class="source-title"><p>${p.field}</p><h1 tabindex="-1">${p.t}</h1></header>${offoStory}`;
  let imageIndex=0;
  const modules=p.modules.map(m=>{
   const ratio=m.height/m.width;
@@ -166,7 +233,7 @@ function showProject(id,push=true){
  projectPage.hidden=false;
  stopAjiya();
  projectPage.innerHTML=`<nav class="case-navigation"><button data-project-return>← 작업 목록으로</button><span>SELECTED WORK / ${String(Math.max(0,index)+1).padStart(2,'0')}</span><a href="mailto:hello@msgdesignstudio.com">프로젝트 문의 ↗</a></nav><article class="project-story">${p.modules?renderSource(p):`<header class="project-intro"><div class="project-eyebrow">${p.field}</div><h1 tabindex="-1">${p.t}</h1><p class="project-english">${p.en}</p><div class="project-summary"><p>${p.intro}</p><dl><div><dt>BRAND</dt><dd>${p.b}</dd></div><div><dt>SCOPE</dt><dd>${p.scope}</dd></div></dl></div></header><img class="project-full-image" src="${p.img}" alt="${p.t}" fetchpriority="high"><section class="project-description"><span>BEHIND THE DESIGN</span><div>${p.d.map(x=>`<p>${x}</p>`).join('')}</div></section><div class="project-gallery">${(p.images||[]).filter(img=>img!==p.img).map((img,i)=>`<img class="project-full-image" src="${img}" alt="${p.t} 상세 이미지 ${i+1}" loading="lazy">`).join('')}</div>`}<footer class="project-end">${p.behance?`<a href="${p.behance}" target="_blank" rel="noopener">Behance에서 보기 ↗</a>`:''}<button data-next="${next.id}"><small>NEXT PROJECT</small><strong>${next.b} ↗</strong></button><button data-project-return>← 작업 목록으로</button></footer></article>`;
- if(p.id==='ajiya'){
+ if(p.id==='ajiya'||p.id==='offo'){
   ajiyaObserver=new IntersectionObserver(entries=>entries.forEach(({target:v,isIntersecting})=>{
    if(!isIntersecting)v.pause();
    else if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)v.play().catch(()=>{});
