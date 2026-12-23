@@ -62,3 +62,5 @@ body{background:#121212}.menubar{background:#121212;border-color:#ffffff40;paddi
 .case-source{display:inline-block;margin:30px 0;border-bottom:1px solid;padding-bottom:6px;font-size:14px}.case-photo{height:auto!important;object-fit:contain}
 @media(max-width:800px){.studio-content .grid2{grid-template-columns:1fr;gap:24px}#about .rows{display:block}.studio-content{margin:0 7px 7px;padding:24px 18px}.folder-heading{padding:23px 18px;gap:12px}.folder-heading h3{font-size:clamp(21px,5vw,32px)}.folder-heading .ko{font-size:12px}.folder-num{min-width:16px}.studio-masthead{padding-block:25px}.masthead-identity h1{width:clamp(135px,30vw,190px);margin-bottom:12px}.masthead-copy strong{font-size:18px}.masthead-copy>span{font-size:9px}.portfolio-tabs button{flex:1}.archive-heading p{justify-self:start}}
 @media(max-width:420px){.folder-heading .ko{display:none}.folder-plus{margin-left:auto}.masthead-identity p{font-size:10px}.masthead-copy strong{font-size:16px}.exhibit-caption{padding-inline:10px;gap:6px}.exhibit-caption b{font-size:12px}.exhibit-caption small{font-size:11px}}
+
+.portfolio-card[data-case="ajiya"]:hover img{transform:none}

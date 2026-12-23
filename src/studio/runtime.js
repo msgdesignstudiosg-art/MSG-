@@ -2,7 +2,7 @@ import existingCases from './curated-projects.json';
 const ajiyaCase = {
  id:'ajiya', t:'AJIYA | 아지야 컵 떡볶이 패키지 디자인', en:'Ajiya Cup Tteokbokki', b:'AJIYA',
  field:'패키지 · 캐릭터', scope:'Packaging Design & Art Direction', y:'', category:'packaging',
- cat:'packaging', categories:['packaging'], img:'/studio-assets/ajiya/07-Cover-Spicy.jpg',
+ cat:'packaging', categories:['packaging'], img:'/studio-assets/ajiya/three-shadows.jpg',
  intro:'', d:[], images:[], modules:[], behance:'https://www.behance.net/gallery/260257973/Ajiya-Topokki-Korean-Cup-Tteokbokki-Packaging'
 };
 const offoCase = {
